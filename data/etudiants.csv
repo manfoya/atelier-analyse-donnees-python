@@ -1,0 +1,145 @@
+id,date_inscription,sexe,age,filiere,note_stats,note_prog,heures_etude,revenu_mensuel,satisfaction,a_ordi,ville,nb_absences
+1,2025-04-23,Homme,22,Biostatistique,15.6,19.6,19.1,243000.0,5.0,Non,Saint-Louis,9
+2,2025-07-21,Femme,21,Économie,12.9,16.0,14.0,,3.0,Non,Ziguinchor,3
+3,2025-05-20,Femme,18,Data Science,17.3,15.7,,203000.0,2.0,Oui,Dakar,2
+4,31/02/2024,Femme,20,Data Science,16.5,17.9,19.3,209000.0,3.0,Non,Ziguinchor,2
+5,2024-09-29,Homme,23,Data Science,12.9,9.1,9.4,104000.0,3.0,Non,Thiès,3
+6,2025-01-13,Femme,99,Économie,8.5,11.8,8.7,81000.0,1.0,Non,Saint-Louis,9
+7,2025-05-11,Femme,24,Santé publique,9.9,14.1,10.3,163000.0,2.0,Non,Dakar,6
+8,2025-07-08,Femme,25,Biostatistique,,12.1,12.1,80000.0,3.0,Non,Saint-Louis,4
+9,2025-05-16,H,21,Économie,16.7,20.0,20.6,153000.0,3.0,Non,Dakar,3
+10,2025-03-09,Femme,23,Biostatistique,8.0,10.6,80.0,98000.0,3.0,Non,Dakar,7
+11,2025-08-11,Homme,22,Santé publique,,19.6,17.7,137000.0,4.0,Non,Dakar,2
+12,2024-10-25,Femme,21,Santé publique,11.7,8.1,10.6,131000.0,2.0,Non,Thiès,4
+13,2025-01-06,Homme,22,Économie,13.8,14.1,14.5,2500000.0,3.0,Non,Dakar,7
+14,2025-02-24,Femme,24,Économie,11.9,15.0,15.2,136000.0,3.0,Non,Saint-Louis,3
+15,2025-10-24,Homme,20,Data Science,13.3,15.5,14.6,113000.0,3.0,Oui,Saint-Louis,6
+16,2024-10-20,Femme,25,Santé publique,13.7,17.8,15.5,,1.0,Non,Dakar,3
+17,2025-05-03,Homme,25,Data Science,5.9,11.0,9.7,299000.0,1.0,Non,Ziguinchor,5
+18,2024-13-45,Femme,22,Data Science,,20.0,18.3,187000.0,2.0,Oui,Saint-Louis,2
+19,2024-11-27,Femme,23,Biostatistique,12.5,20.0,16.4,77000.0,2.0,Non,Rufisque,2
+20,2024-12-15,Homme,19,Biostatistique,10.2,16.2,9.7,169000.0,2.0,Non,Rufisque,11
+21,2025-03-16,Femme,27,Data Science,13.0,,14.5,281000.0,1.0,Oui,Rufisque,5
+22,2024-10-01, H ,24,Data Science,10.8,15.3,,173000.0,1.0,Oui,Rufisque,4
+23,2025-05-02,Femme,23,Économie,20.0,19.0,12.9,223000.0,2.0,Oui,Rufisque,5
+24,2024-10-31,Homme,22,Biostatistique,9.3,12.4,7.8,215000.0,4.0,Oui,Rufisque,4
+25,2025-07-14, F ,23, Data Science ,19.3,15.9,15.4,218000.0,3.0,Non,Rufisque,2
+26,2024-10-13,Femme,21,Data Science,,20.0,24.4,212000.0,5.0,Non,Dakar,1
+27,2024-11-14,Homme,23,Biostatistique,16.7,17.6,18.4,178000.0,3.0,Non,Dakar,3
+28,2025-07-11,Femme,20,Économie,15.5,,15.4,157000.0,3.0,Non, THIÈS ,3
+29,2025-06-26,Femme,23,sante publique,9.1,16.2,8.9,152000.0,3.0,Non,Dakar,0
+30,2025-09-01,Femme,21,Biostatistique,11.3,14.4,14.0,170000.0,3.0,Non,Rufisque,7
+31,2024-12-08,Femme,24,Biostatistique,13.0,15.4,17.2,184000.0,3.0,Non,Rufisque,7
+32,2024-12-18,Femme,22,Santé publique,11.0,12.9,12.1,,3.0,Non,Saint-Louis,6
+33,2025-01-01, H ,23,Économie,13.0,15.6,13.0,152000.0,3.0,Non,Dakar,6
+34,2025-02-21,Homme,28,Santé Publique,2.5,11.1,5.7,163000.0,1.0,Non,Saint-Louis,7
+35,12/10/2025,Homme,24,Data Science,10.0,9.5,9.1,170000.0,2.0,Oui,Ziguinchor,8
+36,2025-09-13,Femme,23,Santé publique,3.1,10.0,5.1,151000.0,1.0,Non,Dakar,9
+37,2025-10-15,Homme,22,Data Science,15.1,15.4,20.2,201000.0,4.0,Non,Rufisque,5
+38,2025-01-21,Femme,20,Data Science,16.1,20.0,14.4,160000.0,4.0,Oui,Saint-Louis,2
+39,2025-10-14,Homme,24,Santé publique,10.6,16.0,15.4,148000.0,3.0,Non,Rufisque,6
+40,2025-05-20,Femme,26,Data Science,9.6,14.3,,109000.0,3.0,Oui,Dakar,1
+41,2025-09-09,Homme,22,Économie,9.5,10.7,6.7,130000.0,1.0,Non,Rufisque,9
+42,2025-06-30,Homme,26,Data Science,11.8,17.6,13.2,175000.0,3.0,Non,ziguinchor,4
+43,2025-08-01,Homme,22,Biostatistique,8.7,13.4,10.0,170000.0,2.0,Non,Saint-Louis,4
+44,2025-05-10,Homme,18,Économie,6.9,15.2,8.6,73000.0,1.0,Non,Rufisque,5
+45,2025-09-30,Femme,21,Biostatistique,12.9,11.3,12.7,207000.0,4.0,Non,Thiès,5
+46,2025-10-21,Homme,20,Data Science,10.9,12.8,12.9,133000.0,2.0,Non,Dakar,6
+47,2025-05-12,Homme,22,Économie,9.3,10.5,11.8,124000.0,1.0,Non,Rufisque,6
+48,2024-09-27,Femme,24,Biostatistique,11.4,14.9,9.4,215000.0,1.0,Non,Saint-Louis,4
+49,2025-01-22,Homme,20,Économie,7.1,7.2,8.6,,1.0,Non,Dakar,5
+50,2024-10-16, F ,22,Data Science,7.8,19.4,12.5,133000.0,3.0,Non,Rufisque,5
+51,2025-10-11,Femme,23,Économie,12.7,18.2,17.4,149000.0,1.0,Non,Ziguinchor,5
+52,2025-10-20,Femme,21,Data Science,9.5,13.6,,110000.0,2.0,Non,Rufisque,7
+53,2024-10-18,Femme,20,Data Science,,11.9,9.9,202000.0,1.0,Oui,Saint-Louis,3
+54,2025-04-26,Homme,22,Data Science,12.3,15.3,11.9,206000.0,2.0,Oui,Dakar,3
+55,2025-05-10,Homme,24,Data Science,13.8,16.8,11.9,,3.0,Non,Saint-Louis,2
+56,2025-02-04,Femme,21,Économie,7.6,10.5,10.1,228000.0,1.0,Non,Thiès,6
+57,13/03/2025,F,21,économie,20.0,20.0,20.2,,3.0,Non,Thiès,4
+58,2025-10-01,Femme,22,Data Science,14.2,20.0,14.1,159000.0,3.0,Oui,Dakar,5
+59,2024-11-14,Femme,23, Data Science ,10.0,15.3,8.6,197000.0,3.0,Oui,Dakar,8
+60,18/09/2025,Femme,21,Économie,0.0,8.1,5.0,91000.0,1.0,Non,Dakar,6
+61,2025-03-07, H ,21,Data Science,13.2,19.9,11.8,153000.0,4.0,Non,Dakar,0
+62,2025-09-06,Homme,22,Data Science,16.6,15.3,18.4,176000.0,4.0,Non,Dakar,3
+63,2025-09-22,Femme,20,Data Science,,18.1,13.3,165000.0,4.0,Non,Thiès,2
+64,2024-09-13,Homme,22,Biostatistique,4.9,6.6,3.2,257000.0,,Non,Saint-Louis,6
+65,2025-02-10,Homme,21,Santé publique,4.7,12.9,7.0,179000.0,1.0,Non,Thiès,2
+66,2025-02-19,Homme,26,Santé publique,8.5,16.8,,181000.0,1.0,Oui,Thiès,7
+67,2024-12-30,Femme,21,Biostatistique,15.2,20.0,16.8,105000.0,4.0,Non,Dakar,8
+68,2025-08-16,Femme,23,Data Science,13.5,14.5,13.1,157000.0,3.0,Non,Dakar,6
+69,2024-12-05,Homme,23,Économie,8.7,15.6,13.1,130000.0,3.0,Non,Dakar,9
+70,2025-02-25,Homme,20,Data Science,13.8,20.0,16.8,271000.0,3.0,Non,Dakar,5
+71,2025-06-22,Femme,20,Data Science,19.6,20.0,17.5,146000.0,3.0,Non,Dakar,3
+72,2025-06-18,Femme,21,Data Science,10.5,10.8,9.8,170000.0,1.0,Non,Thiès,3
+73,23/09/2024,Femme,24,Économie,11.9,14.4,14.3,220000.0,3.0,Oui,Dakar,3
+74,2025-08-12,Femme,21,Santé publique,7.7,12.1,8.7,195000.0,2.0,Oui,ziguinchor,6
+75,2025-10-16,Femme,21,Santé publique,10.7,15.6,8.2,101000.0,,Non,Ziguinchor,4
+76,2025-06-11,Femme,18,Économie,15.6,19.1,14.9,194000.0,3.0,Oui,Dakar,4
+77,24/04/2025,Femme,21,Biostatistique,5.7,13.0,,197000.0,1.0,Non,Dakar,6
+78,2024-12-27,H,23,Santé publique,10.4,10.2,13.2,157000.0,3.0,Non,Ziguinchor,7
+79,2024-09-21,Homme,23,Biostatistique,9.6,14.3,13.8,186000.0,2.0,Non,Ziguinchor,6
+80,2025-06-29,H,23,Biostatistique,17.5,20.0,,170000.0,3.0,Non,Saint-Louis,5
+81,2024-12-11,Femme,22,Biostatistique,8.7,12.0,7.9,,2.0,Non,Saint-Louis,5
+82,2025-10-01,Femme,22,Économie,11.2,11.1,14.0,140000.0,,Non,Dakar,3
+83,2025-03-28,Homme,24,Data Science,10.4,16.9,12.0,166000.0,1.0,Non,Rufisque,11
+84,2025-02-27,Femme,22,Biostatistique,16.7,20.0,18.4,139000.0,3.0,Non,Saint-Louis,5
+85,2024-11-26,Femme,18,Biostatistique,9.7,11.5,9.5,189000.0,3.0,Non,Rufisque,1
+86,2025-01-08,homme,24,économie,10.6,15.0,8.1,210000.0,1.0,Non,Dakar,5
+87,2025-10-15,Homme,20,Data Science,11.9,12.0,14.5,177000.0,2.0,Oui,Dakar,4
+88,2025-05-28,H,25,Économie,4.4,9.3,9.1,,1.0,Non,Rufisque,7
+89,12/04/2025,Femme,26,Data Science,11.4,14.1,7.3,226000.0,2.0,Oui,Dakar,6
+90,2024-12-12,Homme,24,sante publique,11.8,17.9,16.1,171000.0,3.0,Non,Saint Louis,6
+91,07/02/2025,Femme,24,Santé publique,15.0,,14.2,181000.0,2.0,Non,Ziguinchor,3
+92,2025-01-19,Femme,26,Biostatistique,4.8,6.4,2.0,131000.0,1.0,Non,Dakar,8
+93,2025-08-01,Homme,20,Santé publique,5.3,10.1,8.8,155000.0,1.0,Non,Saint-Louis,6
+94,2025-02-04,Homme,23,Économie,,12.5,8.1,210000.0,1.0,Non,Dakar,3
+95,2025-03-20,Femme,23,biostatistique,12.8,16.0,15.1,198000.0,3.0,Non,Ziguinchor,10
+96,2025-08-18,Femme,20,Économie,14.9,,18.4,157000.0,2.0,Non,Saint-Louis,7
+97,2024-12-14,Femme,26,Data Science,18.5,16.9,20.7,165000.0,,Oui,Saint-Louis,1
+98,2025-07-10,Homme,21,Santé publique,11.4,19.4,15.3,174000.0,3.0,Non,Dakar,4
+99,2024-12-08,Femme,21,Biostatistique,8.1,17.2,8.1,123000.0,2.0,Non,Dakar,11
+100,2025-08-26,Femme,23,Économie,,12.8,8.0,157000.0,1.0,Non, THIÈS ,6
+101,2025-01-21,Homme,24,Santé publique,9.8,12.0,8.7,142000.0,2.0,Non,Saint-Louis,7
+102,2024-09-02,Homme,21,Biostatistique,10.3,14.3,14.5,103000.0,3.0,Non,Rufisque,3
+103,2025-03-09,Homme,21,Santé Publique,13.3,20.0,17.6,172000.0,3.0,Non,Dakar,3
+104,2024-11-16,Femme,23,Data Science,6.7,7.4,4.8,159000.0,1.0,Non,Thiès,7
+105,2025-03-15,Femme,19,Économie,10.0,13.7,14.9,99000.0,,Non,Rufisque,5
+106,2025-09-19,Femme,21,Biostatistique,16.0,13.4,16.2,129000.0,2.0,Non,Dakar,6
+107,2025-02-13,Femme,20,Économie,13.2,16.8,13.8,161000.0,3.0,Non, THIÈS ,4
+108,2025-05-10,Femme,21,Santé publique,20.0,,25.4,50000.0,5.0,Non,Rufisque,1
+109,2025-02-09,Femme,22,Économie,12.2,15.7,14.6,173000.0,2.0,Non,Saint-Louis,8
+110,2025-10-03,Femme,26,Data Science,13.9,15.8,12.6,177000.0,3.0,Non,Dakar,3
+111,2025-03-17,Homme,24,Économie,13.4,15.2,14.9,194000.0,,Non,dakar,1
+112,2025-02-11,Femme,22,Data Science,13.3,14.8,10.3,138000.0,1.0,Non,Dakar,6
+113,2024-12-20,Femme,22,DATA SCIENCE,6.9,8.3,8.1,101000.0,2.0,Non,Dakar,3
+114,2024-11-25,Homme,24,biostatistique,12.4,15.9,14.2,193000.0,1.0,Oui,Rufisque,7
+115,2025-03-20,Homme,23,Biostatistique,12.6,17.2,17.1,103000.0,3.0,Non,Saint-Louis,5
+116,2025-05-29,Homme,24,Biostatistique,,9.4,11.6,189000.0,2.0,Non,ziguinchor,4
+117,2025-08-24,Femme,25,Biostatistique,15.4,15.4,16.2,135000.0,3.0,Non,Saint-Louis,8
+118,2024-11-26,Homme,20,Data Science,10.9,12.5,11.0,119000.0,2.0,Non,Thiès,4
+119,2024-11-29,Homme,18,Biostatistique,15.8,,19.0,178000.0,4.0,Non,Ziguinchor,4
+120,2024-12-28,Femme,22,Data Science,14.8,17.2,13.4,,4.0,Non,Saint-Louis,4
+121,2025-03-27, H ,22,Économie,12.8,15.5,14.6,158000.0,2.0,Non,Ziguinchor,5
+122,2025-02-20,Femme,23,Santé publique,11.6,16.5,15.6,154000.0,2.0,Non,Saint-Louis,5
+123,2024-11-03,Femme,21,Data Science,,9.4,7.1,89000.0,1.0,Non,Dakar,7
+124,2025-07-15,F,22,Data Science,13.0,8.8,11.8,202000.0,1.0,Oui,Thiès,5
+125,2025-04-27,Homme,23,Data Science,18.0,20.0,19.9,,5.0,Non,Dakar,2
+126,16/04/2025,Femme,23,Biostatistique,,12.8,,153000.0,1.0,Non,Dakar,7
+127,2024-09-22,Femme,25,Économie,17.0,19.5,18.1,,3.0,Non,ziguinchor,2
+128,2025-04-26,Femme,18,Santé publique,13.8,15.8,16.0,94000.0,3.0,Non,Thiès,2
+129,2025-05-06,Homme,19,Data Science,3.1,9.5,5.2,,1.0,Non,Dakar,8
+130,2025-03-24,Femme,25,Data Science,12.6,16.7,15.3,165000.0,3.0,Non,Dakar,4
+131,2024-12-26,Femme,23,Santé publique,4.8,11.9,8.1,152000.0,1.0,Oui,Ziguinchor,12
+132,2025-10-04,Homme,24,Économie,12.0,17.5,13.5,55000.0,1.0,Non,Saint Louis,5
+133,2025-06-08,Homme,22,Économie,9.8,12.0,10.8,181000.0,1.0,Non,Thiès,5
+134,2025-10-24,Homme,21,Santé publique,10.8,16.7,12.6,,1.0,Non,Saint-Louis,5
+135,2025-06-11,Femme,23,Biostatistique,6.7,13.6,12.2,210000.0,2.0,Non,Dakar,5
+136,2025-03-30,H,20,Économie,8.6,11.9,13.5,,3.0,Non,Thiès,3
+137,2024-11-28,Femme,19,Économie,9.7,,10.7,157000.0,3.0,Non,Dakar,7
+138,2025-04-15,Femme,20,Santé publique,4.2,9.6,7.1,182000.0,1.0,Oui,Rufisque,3
+139,2025-05-08,Femme,22,Data Science,11.7,15.8,8.5,176000.0,2.0,Non,Dakar,1
+140,2024-09-04,Femme,24, Data Science ,12.9,16.6,16.2,173000.0,3.0,Non,Dakar,9
+11,2025-08-11,Homme,22,Santé publique,,19.6,17.7,137000.0,4.0,Non,Dakar,2
+42,2025-06-30,Homme,26,Data Science,11.8,17.6,13.2,175000.0,3.0,Non,ziguinchor,4
+78,2024-12-27,H,23,Santé publique,10.4,10.2,13.2,157000.0,3.0,Non,Ziguinchor,7
+109,2025-02-09,Femme,22,Économie,12.2,15.7,14.6,173000.0,2.0,Non,Saint-Louis,8

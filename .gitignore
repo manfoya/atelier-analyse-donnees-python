@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+*.aux
+*.log
+*.out
+*.tex
+*_files/
+notebooks/*.pdf
+.venv/
